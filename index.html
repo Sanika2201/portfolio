@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanika Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Sanika</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button onclick="toggleDark()">🌙</button></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <img src="profile.jpg" class="profile">
+  <h1>Hello, I'm Sanika</h1>
+  <p>Web Developer | Student</p>
+  <button class="main-btn">View My Work</button>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate web developer who loves designing responsive and interactive websites. My career goal is to become a full-stack developer.</p>
+
+  <h3>Skills</h3>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <img src="project1.png">
+      <h3>Portfolio Website</h3>
+      <p>Personal responsive portfolio website.</p>
+      <button>View</button>
+    </div>
+
+    <div class="card">
+      <img src="project2.png">
+      <h3>Login System</h3>
+      <p>Login page with validation.</p>
+      <button>View</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="form">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="msg" placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+    <p id="error"></p>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Sanika Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
